@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playing Card Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Playing Card Detector</h1>
+    <video id="video" width="640" height="480" autoplay playsinline style="display: none;"></video>
+    <canvas id="outputCanvas"></canvas>
+    <div id="results"></div>
+
+    <!-- Hidden image for the template -->
+    <img id="templateImage" src="10C.png" alt="Template" style="display: none;" />
+
+    <script src="https://docs.opencv.org/4.x/opencv.js" async></script>
+    <script src="script.js"></script>
+</body>
+</html>
