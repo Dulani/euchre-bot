@@ -10,6 +10,7 @@ This project is a simple web page that uses OpenCV.js to perform object detectio
 3.  The application will load the MobileNet-SSD model and start detecting objects in the video stream.
 
 -or-
+
 4. Load directly from [github.io](https://dulani.github.io/euchre-bot/)
 
 ## Model
